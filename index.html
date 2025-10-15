@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF--8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>My Digital Pet</h1>
+        
+        <div id="pet-container">
+            <div id="pet">^_^</div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat">
+                <label>❤️ Happiness</label>
+                <progress id="happiness-bar" value="50" max="100"></progress>
+            </div>
+            <div class="stat">
+                <label>🍔 Hunger</label>
+                <progress id="hunger-bar" value="50" max="100"></progress>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="feed-button">Feed</button>
+            <button id="play-button">Play</button>
+            <button id="reset-button">New Pet</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
